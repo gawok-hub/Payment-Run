@@ -1,0 +1,6 @@
+{
+  "name": "Surat Edaran Skedul Pembayaran Vendor & Administrasi Keuangan",
+  "description": "Generator dan portal Surat Edaran Resmi skedul pembayaran vendor, prosedur penagihan terperinci, helpdesk verifikasi tim finance, dan lampiran template formulir administrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
